@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T17:03:51+08:00",
+  "generated_at": "2026-12-03T17:07:48+08:00",
   "tz": "Asia/Shanghai",
   "tz_abbr": "CST",
   "counts": {
     "bots": 11,
     "active": 1,
-    "today": 34
+    "today": 36
   },
   "clusters": [
     {
@@ -202,14 +202,28 @@
       "cluster": "trading",
       "status": "active",
       "doing_now": "工作中",
-      "last_active": "2026-12-03T17:02:07+08:00",
-      "activity_today": 10,
-      "events_24h": 15,
+      "last_active": "2026-12-03T17:07:21+08:00",
+      "activity_today": 12,
+      "events_24h": 17,
       "x": 1040.0,
       "y": 630.0
     }
   ],
   "ticker": [
+    {
+      "at": "2026-12-03T17:07:21+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T17:06:46+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
     {
       "at": "2026-12-03T17:02:07+08:00",
       "bot": "价格行为学专家",
@@ -474,20 +488,6 @@
       "bot": "价格行为学专家",
       "bot_id": "ef808df8",
       "cluster": "trading",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T19:28:31+08:00",
-      "bot": "价格行为学专家",
-      "bot_id": "ef808df8",
-      "cluster": "trading",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T18:54:40+08:00",
-      "bot": "工程主管",
-      "bot_id": "16846992",
-      "cluster": "engineering",
       "label": "作出回复"
     }
   ],
