@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T16:46:58+08:00",
+  "generated_at": "2026-12-03T17:03:51+08:00",
   "tz": "Asia/Shanghai",
   "tz_abbr": "CST",
   "counts": {
     "bots": 11,
-    "active": 0,
-    "today": 30
+    "active": 1,
+    "today": 34
   },
   "clusters": [
     {
@@ -200,16 +200,44 @@
       "name": "价格行为学专家",
       "role": "机器人",
       "cluster": "trading",
-      "status": "recent",
-      "doing_now": "空闲",
-      "last_active": "2026-12-03T10:58:09+08:00",
-      "activity_today": 6,
-      "events_24h": 12,
+      "status": "active",
+      "doing_now": "工作中",
+      "last_active": "2026-12-03T17:02:07+08:00",
+      "activity_today": 10,
+      "events_24h": 15,
       "x": 1040.0,
       "y": 630.0
     }
   ],
   "ticker": [
+    {
+      "at": "2026-12-03T17:02:07+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T17:02:07+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T16:56:18+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T16:55:43+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "收到消息"
+    },
     {
       "at": "2026-12-03T16:29:49+08:00",
       "bot": "Live Bot Map",
@@ -460,34 +488,6 @@
       "bot": "工程主管",
       "bot_id": "16846992",
       "cluster": "engineering",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T18:54:16+08:00",
-      "bot": "工程主管",
-      "bot_id": "16846992",
-      "cluster": "engineering",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T18:54:02+08:00",
-      "bot": "工程主管",
-      "bot_id": "16846992",
-      "cluster": "engineering",
-      "label": "收到消息"
-    },
-    {
-      "at": "2026-12-02T16:56:05+08:00",
-      "bot": "价格行为学专家",
-      "bot_id": "ef808df8",
-      "cluster": "trading",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T15:55:48+08:00",
-      "bot": "价格行为学专家",
-      "bot_id": "ef808df8",
-      "cluster": "trading",
       "label": "作出回复"
     }
   ],
