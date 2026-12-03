@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="实时机器人星座图：仅显示名称、角色、时间和通用活动。">
+  <title>实时机器人地图 · 星座</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>实时机器人地图</h1>
+      <span class="live" id="live"><i></i><span id="live-text">LIVE</span></span>
+    </div>
+    <div class="stats" aria-live="polite">
+      <span>机器人 <b id="c-bots">–</b></span>
+      <span>活跃 <b id="c-active">–</b></span>
+      <span>今日事件 <b id="c-today">–</b></span>
+    </div>
+    <div class="controls">
+      <input type="search" id="search" placeholder="搜索名称或角色" autocomplete="off">
+      <nav class="nav">
+        <a href="index.html">地图</a>
+        <a href="list.html">列表</a>
+        <a href="constellation.html" class="is-current">星座</a>
+      </nav>
+    </div>
+  </header>
+  <div class="filters" id="filters"></div>
+  <div class="banner" id="banner" role="status"></div>
+  <div class="empty" id="empty">没有匹配的机器人。</div>
+  <main class="stage">
+    <div class="dust" aria-hidden="true"></div>
+    <svg id="constellation" viewBox="0 0 1280 800" role="img" aria-label="机器人星座图"></svg>
+    <div class="tip" id="tip"></div>
+  </main>
+  <div class="legend">
+    <span><i class="dot pulse"></i>10 分钟内活跃</span>
+    <span><i class="dot glow"></i>24 小时内活跃</span>
+    <span><i class="dot dim"></i>更早或空闲</span>
+    <span id="updated"></span>
+  </div>
+  <footer class="ticker-wrap">
+    <div class="ticker-label">活动条 · 仅通用动作</div>
+    <div class="ticker" id="ticker"></div>
+  </footer>
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="constellation.js"></script>
+</body>
+</html>

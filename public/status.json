@@ -1,0 +1,495 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-03T15:55:21+08:00",
+  "tz": "Asia/Shanghai",
+  "tz_abbr": "CST",
+  "counts": {
+    "bots": 11,
+    "active": 1,
+    "today": 23
+  },
+  "clusters": [
+    {
+      "id": "engineering",
+      "name": "工程与项目",
+      "color": "#4cc9f0",
+      "hub": {
+        "x": 240.0,
+        "y": 210.0
+      }
+    },
+    {
+      "id": "ops",
+      "name": "事务助理",
+      "color": "#80ed99",
+      "hub": {
+        "x": 250.0,
+        "y": 540.0
+      }
+    },
+    {
+      "id": "social",
+      "name": "社交与内容",
+      "color": "#f72585",
+      "hub": {
+        "x": 1040.0,
+        "y": 210.0
+      }
+    },
+    {
+      "id": "creative",
+      "name": "创作",
+      "color": "#ffd166",
+      "hub": {
+        "x": 640.0,
+        "y": 150.0
+      }
+    },
+    {
+      "id": "trading",
+      "name": "交易研究",
+      "color": "#ff8c42",
+      "hub": {
+        "x": 1040.0,
+        "y": 540.0
+      }
+    },
+    {
+      "id": "system",
+      "name": "系统",
+      "color": "#c77dff",
+      "hub": {
+        "x": 640.0,
+        "y": 470.0
+      }
+    }
+  ],
+  "bots": [
+    {
+      "id": "0f023184",
+      "name": "X 运营",
+      "role": "机器人",
+      "cluster": "social",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": "2026-11-30T23:17:31+08:00",
+      "activity_today": 0,
+      "events_24h": 0,
+      "x": 940.0,
+      "y": 150.0
+    },
+    {
+      "id": "16846992",
+      "name": "工程主管",
+      "role": "参考官方模板 Lingxi's Engineer Bot 的中文版。",
+      "cluster": "engineering",
+      "status": "recent",
+      "doing_now": "空闲",
+      "last_active": "2026-12-02T18:54:40+08:00",
+      "activity_today": 0,
+      "events_24h": 3,
+      "x": 150.0,
+      "y": 270.0
+    },
+    {
+      "id": "1d5b74b4",
+      "name": "工作助理",
+      "role": "机器人",
+      "cluster": "ops",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": "2026-12-01T16:34:54+08:00",
+      "activity_today": 0,
+      "events_24h": 0,
+      "x": 250.0,
+      "y": 630.0
+    },
+    {
+      "id": "5b5b8294",
+      "name": "X 内容分发",
+      "role": "参考官方模板 Distro Bot 的中文版，只保留 X 内容这一块（不碰广告投放和付费推广）。",
+      "cluster": "social",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": "2026-12-02T14:32:24+08:00",
+      "activity_today": 0,
+      "events_24h": 0,
+      "x": 1140.0,
+      "y": 150.0
+    },
+    {
+      "id": "5e28d7d3",
+      "name": "Live Bot Map",
+      "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an activity ticker, search and a card list.",
+      "cluster": "system",
+      "status": "active",
+      "doing_now": "工作中",
+      "last_active": "2026-12-03T15:45:51+08:00",
+      "activity_today": 17,
+      "events_24h": 17,
+      "x": 640.0,
+      "y": 560.0
+    },
+    {
+      "id": "6388f28a",
+      "name": "项目经理",
+      "role": "参考官方模板 Projects Manager 的中文版。",
+      "cluster": "engineering",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": "2026-12-02T14:32:11+08:00",
+      "activity_today": 0,
+      "events_24h": 0,
+      "x": 330.0,
+      "y": 270.0
+    },
+    {
+      "id": "6980309d",
+      "name": "行政助理",
+      "role": "参考官方模板 Executive Assistant 的中文版，按产线程序员的工作习惯改写。",
+      "cluster": "ops",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": "2026-12-02T15:44:33+08:00",
+      "activity_today": 0,
+      "events_24h": 0,
+      "x": 140.0,
+      "y": 480.0
+    },
+    {
+      "id": "d5d35f8d",
+      "name": "Remi",
+      "role": "A teammate with its own computer that takes real work off your plate.",
+      "cluster": "ops",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": "2026-12-02T15:19:14+08:00",
+      "activity_today": 0,
+      "events_24h": 0,
+      "x": 360.0,
+      "y": 480.0
+    },
+    {
+      "id": "dbcc0b5c",
+      "name": "漫画画家",
+      "role": "机器人",
+      "cluster": "creative",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": "2026-11-27T12:08:40+08:00",
+      "activity_today": 0,
+      "events_24h": 0,
+      "x": 640.0,
+      "y": 240.0
+    },
+    {
+      "id": "de0998d3",
+      "name": "直播运营",
+      "role": "机器人",
+      "cluster": "social",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": "2026-11-23T18:45:45+08:00",
+      "activity_today": 0,
+      "events_24h": 0,
+      "x": 1040.0,
+      "y": 300.0
+    },
+    {
+      "id": "ef808df8",
+      "name": "价格行为学专家",
+      "role": "机器人",
+      "cluster": "trading",
+      "status": "recent",
+      "doing_now": "空闲",
+      "last_active": "2026-12-03T10:58:09+08:00",
+      "activity_today": 6,
+      "events_24h": 13,
+      "x": 1040.0,
+      "y": 630.0
+    }
+  ],
+  "ticker": [
+    {
+      "at": "2026-12-03T15:45:51+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T15:45:15+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T15:44:58+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "收到消息"
+    },
+    {
+      "at": "2026-12-03T15:44:12+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T15:42:37+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T13:54:55+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T13:54:48+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "收到消息"
+    },
+    {
+      "at": "2026-12-03T11:13:07+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T11:12:00+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T11:11:44+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T11:11:39+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "收到消息"
+    },
+    {
+      "at": "2026-12-03T11:04:01+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T11:03:27+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T11:03:09+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "收到消息"
+    },
+    {
+      "at": "2026-12-03T10:58:09+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T09:54:55+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T09:43:18+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T09:42:54+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T09:42:10+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T09:39:29+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T08:25:18+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T08:13:46+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T00:13:30+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T23:58:41+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T22:55:32+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T22:08:54+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T20:37:53+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T19:28:31+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T18:54:40+08:00",
+      "bot": "工程主管",
+      "bot_id": "16846992",
+      "cluster": "engineering",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T18:54:16+08:00",
+      "bot": "工程主管",
+      "bot_id": "16846992",
+      "cluster": "engineering",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T18:54:02+08:00",
+      "bot": "工程主管",
+      "bot_id": "16846992",
+      "cluster": "engineering",
+      "label": "收到消息"
+    },
+    {
+      "at": "2026-12-02T16:56:05+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T15:55:48+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T15:44:33+08:00",
+      "bot": "行政助理",
+      "bot_id": "6980309d",
+      "cluster": "ops",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T15:44:21+08:00",
+      "bot": "行政助理",
+      "bot_id": "6980309d",
+      "cluster": "ops",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T15:19:14+08:00",
+      "bot": "Remi",
+      "bot_id": "d5d35f8d",
+      "cluster": "ops",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T15:13:38+08:00",
+      "bot": "Remi",
+      "bot_id": "d5d35f8d",
+      "cluster": "ops",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T15:13:34+08:00",
+      "bot": "Remi",
+      "bot_id": "d5d35f8d",
+      "cluster": "ops",
+      "label": "收到消息"
+    },
+    {
+      "at": "2026-12-02T14:54:10+08:00",
+      "bot": "价格行为学专家",
+      "bot_id": "ef808df8",
+      "cluster": "trading",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-02T14:32:34+08:00",
+      "bot": "Remi",
+      "bot_id": "d5d35f8d",
+      "cluster": "ops",
+      "label": "作出回复"
+    }
+  ],
+  "projects": []
+}

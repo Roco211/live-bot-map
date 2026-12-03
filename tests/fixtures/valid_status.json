@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-03T15:00:00+08:00",
+  "tz": "Asia/Shanghai",
+  "tz_abbr": "CST",
+  "counts": {
+    "bots": 2,
+    "active": 1,
+    "today": 3
+  },
+  "clusters": [
+    {
+      "id": "engineering",
+      "name": "工程与项目",
+      "color": "#4cc9f0",
+      "hub": {
+        "x": 240,
+        "y": 210
+      }
+    },
+    {
+      "id": "other",
+      "name": "其他",
+      "color": "#8b93a7",
+      "hub": {
+        "x": 640,
+        "y": 720
+      }
+    }
+  ],
+  "bots": [
+    {
+      "id": "aaa11111",
+      "name": "工程主管",
+      "role": "负责拆解开发任务。",
+      "cluster": "engineering",
+      "status": "active",
+      "doing_now": "工作中",
+      "last_active": "2026-12-03T14:55:00+08:00",
+      "activity_today": 2,
+      "events_24h": 2,
+      "x": 150,
+      "y": 270
+    },
+    {
+      "id": "bbb22222",
+      "name": "未分组机器人",
+      "role": "一只未映射的测试机器人。",
+      "cluster": "other",
+      "status": "idle",
+      "doing_now": "空闲",
+      "last_active": null,
+      "activity_today": 1,
+      "events_24h": 1,
+      "x": 700,
+      "y": 740
+    }
+  ],
+  "ticker": [
+    {
+      "at": "2026-12-03T14:55:00+08:00",
+      "bot": "工程主管",
+      "bot_id": "aaa11111",
+      "cluster": "engineering",
+      "label": "作出回复"
+    }
+  ],
+  "projects": []
+}
