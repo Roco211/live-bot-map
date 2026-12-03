@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T15:55:21+08:00",
+  "generated_at": "2026-12-03T16:35:28+08:00",
   "tz": "Asia/Shanghai",
   "tz_abbr": "CST",
   "counts": {
     "bots": 11,
     "active": 1,
-    "today": 23
+    "today": 30
   },
   "clusters": [
     {
@@ -124,9 +124,9 @@
       "cluster": "system",
       "status": "active",
       "doing_now": "工作中",
-      "last_active": "2026-12-03T15:45:51+08:00",
-      "activity_today": 17,
-      "events_24h": 17,
+      "last_active": "2026-12-03T16:29:49+08:00",
+      "activity_today": 24,
+      "events_24h": 24,
       "x": 640.0,
       "y": 560.0
     },
@@ -204,12 +204,61 @@
       "doing_now": "空闲",
       "last_active": "2026-12-03T10:58:09+08:00",
       "activity_today": 6,
-      "events_24h": 13,
+      "events_24h": 12,
       "x": 1040.0,
       "y": 630.0
     }
   ],
   "ticker": [
+    {
+      "at": "2026-12-03T16:29:49+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T16:28:55+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T16:27:59+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "收到消息"
+    },
+    {
+      "at": "2026-12-03T16:19:37+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T16:19:05+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
+    {
+      "at": "2026-12-03T16:18:48+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "收到消息"
+    },
+    {
+      "at": "2026-12-03T15:57:44+08:00",
+      "bot": "Live Bot Map",
+      "bot_id": "5e28d7d3",
+      "cluster": "system",
+      "label": "作出回复"
+    },
     {
       "at": "2026-12-03T15:45:51+08:00",
       "bot": "Live Bot Map",
@@ -439,55 +488,6 @@
       "bot": "价格行为学专家",
       "bot_id": "ef808df8",
       "cluster": "trading",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T15:44:33+08:00",
-      "bot": "行政助理",
-      "bot_id": "6980309d",
-      "cluster": "ops",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T15:44:21+08:00",
-      "bot": "行政助理",
-      "bot_id": "6980309d",
-      "cluster": "ops",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T15:19:14+08:00",
-      "bot": "Remi",
-      "bot_id": "d5d35f8d",
-      "cluster": "ops",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T15:13:38+08:00",
-      "bot": "Remi",
-      "bot_id": "d5d35f8d",
-      "cluster": "ops",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T15:13:34+08:00",
-      "bot": "Remi",
-      "bot_id": "d5d35f8d",
-      "cluster": "ops",
-      "label": "收到消息"
-    },
-    {
-      "at": "2026-12-02T14:54:10+08:00",
-      "bot": "价格行为学专家",
-      "bot_id": "ef808df8",
-      "cluster": "trading",
-      "label": "作出回复"
-    },
-    {
-      "at": "2026-12-02T14:32:34+08:00",
-      "bot": "Remi",
-      "bot_id": "d5d35f8d",
-      "cluster": "ops",
       "label": "作出回复"
     }
   ],
