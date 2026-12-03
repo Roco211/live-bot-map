@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T16:35:28+08:00",
+  "generated_at": "2026-12-03T16:46:58+08:00",
   "tz": "Asia/Shanghai",
   "tz_abbr": "CST",
   "counts": {
     "bots": 11,
-    "active": 1,
+    "active": 0,
     "today": 30
   },
   "clusters": [
@@ -122,8 +122,8 @@
       "name": "Live Bot Map",
       "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an activity ticker, search and a card list.",
       "cluster": "system",
-      "status": "active",
-      "doing_now": "工作中",
+      "status": "recent",
+      "doing_now": "空闲",
       "last_active": "2026-12-03T16:29:49+08:00",
       "activity_today": 24,
       "events_24h": 24,
